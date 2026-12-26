@@ -1,0 +1,11 @@
+build/
+.dub/
+*.o
+*.a
+dub.selections.json
+/daiku-demangle
+
+# Agent files belong only into the workspace repository.
+AGENTS.md
+CLAUDE.md
+.claude/
