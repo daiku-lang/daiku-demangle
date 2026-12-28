@@ -1,0 +1,21 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    container: ghcr.io/daiku-lang/daiku:0.1.0-alpha.1
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      # dub uses git to determine the version.
+      - run: git config --global --add safe.directory '*'
+      - run: ./test.sh ldc2
