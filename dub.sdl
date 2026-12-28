@@ -6,4 +6,4 @@ license "BSL-1.0"
 homepage "https://github.com/daiku-lang/daiku-demangle"
 targetType "executable"
 
-dependency "daiku:mangle" path="../daiku"
+dependency "daiku:mangle" version="~>0.1.0-alpha.1"
